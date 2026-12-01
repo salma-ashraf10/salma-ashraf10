@@ -104,12 +104,6 @@ My experience comes from CTF competitions, Hack The Box, bug bounty programs, an
 ![HTML5](https://img.shields.io/badge/HTML5-181717?style=for-the-badge&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-181717?style=for-the-badge&logo=css3&logoColor=1572B6)
  
-**Frameworks & Libraries**
- 
-![FastAPI](https://img.shields.io/badge/FastAPI-181717?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Node.js](https://img.shields.io/badge/Node.js-181717?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Flask](https://img.shields.io/badge/Flask-181717?style=for-the-badge&logo=flask&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-181717?style=for-the-badge&logo=laravel&logoColor=FF2D20)
  
 **Databases**
  
@@ -120,9 +114,6 @@ My experience comes from CTF competitions, Hack The Box, bug bounty programs, an
  
 **AI & Data**
  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-181717?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![PyTorch](https://img.shields.io/badge/PyTorch-181717?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-181717?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 ![NumPy](https://img.shields.io/badge/NumPy-181717?style=for-the-badge&logo=numpy&logoColor=013243)
 ![Pandas](https://img.shields.io/badge/Pandas-181717?style=for-the-badge&logo=pandas&logoColor=150458)
  
